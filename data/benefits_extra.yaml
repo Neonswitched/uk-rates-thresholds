@@ -1,0 +1,309 @@
+# LODESTONE expansion wave 1 — deeper benefits, savings, consumer figures (2026/27)
+# Collected 2026-08-11 from official sources.
+
+- id: uc_child_elements
+  name: Universal Credit child elements
+  category: benefits
+  value: "First child (born pre-Apr 2017) £351.88/mo · second/subsequent £303.94/mo · disabled child addition £164.79 lower / £514.71 higher"
+  unit: per month
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: 3.8% uprating. Two-child limit still applies to third+ children born after 6 Apr 2017.
+  history:
+    - "£339.00 / £292.81 from 2025-04-07"
+    - "£333.33 / £287.92 from 2024-04-08"
+
+- id: uc_lcwra_element
+  name: UC limited capability for work element (LCWRA)
+  category: benefits
+  value: "£217.26/mo for NEW claims from April 2026 · £429.80/mo protected rate (existing claimants, severe conditions, terminal illness)"
+  unit: per month
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: UC Act 2025 roughly halved and froze the new-claim rate (frozen until 2029/30); existing claimants keep the uprated rate.
+  history:
+    - "£423.27 (all claimants) from 2025-04-07"
+    - "£416.19 from 2024-04-08"
+
+- id: uc_childcare_costs
+  name: UC childcare costs maximum
+  category: benefits
+  value: "£1,071.09/mo (1 child) · £1,836.16/mo (2+ children) · covers up to 85% of costs"
+  unit: per month
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Caps uprated annually by CPI since 2024.
+  history:
+    - "£1,031.88 / £1,768.94 from 2025-04-07"
+    - "£1,014.63 / £1,739.37 from 2024-04-08"
+
+- id: local_housing_allowance_status
+  name: Local Housing Allowance rates (status)
+  category: benefits
+  value: "Frozen for 2026/27 at April 2024 cash levels (30th percentile of January 2024 rents)"
+  unit: policy status
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/government/publications/universal-credit-local-housing-allowance-rates-2026-to-2027
+  source_org: DWP
+  confidence: secondary
+  checked_at: "2026-08-11"
+  notes: Frozen 2020–2024, restored April 2024, re-frozen 2025/26 and 2026/27. Local rates via the official LHA lookup.
+  history:
+    - "Frozen at Apr 2024 levels in 2025/26"
+    - "Restored to 30th percentile 2024-04"
+
+- id: bereavement_support_payment
+  name: Bereavement Support Payment
+  category: benefits
+  value: "Higher: £3,500 lump sum + £350/mo × 18 · Standard: £2,500 + £100/mo × 18"
+  unit: lump sum + monthly
+  valid_from: "2017-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/bereavement-support-payment
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Never uprated — unchanged since April 2017 introduction. Higher rate for those with children or pregnant.
+  history:
+    - "Unchanged since 2017-04-06"
+
+- id: funeral_expenses_payment
+  name: Funeral Expenses Payment
+  category: benefits
+  value: "Up to £1,000 for other costs · necessary burial/cremation fees paid in full on top"
+  unit: maximum
+  valid_from: "2020-04-08"
+  valid_to: null
+  source_url: https://www.gov.uk/funeral-payments/what-youll-get
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Cap unchanged since raised from £700 in April 2020.
+  history:
+    - "£700 from 2003 to 2020-04"
+
+- id: sure_start_maternity_grant
+  name: Sure Start Maternity Grant
+  category: benefits
+  value: "£500 one-off"
+  unit: one-off
+  valid_from: "2002-01-01"
+  valid_to: null
+  source_url: https://www.gov.uk/sure-start-maternity-grant
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Frozen at £500 since 2002. First child only (or multiple birth). Scotland has Best Start Grant instead.
+  history:
+    - "£300 from 2000 to 2002"
+
+- id: healthy_start_payments
+  name: Healthy Start weekly payments
+  category: benefits
+  value: "£4.65/week (pregnancy + children 1–4) · £9.30/week (children under 1)"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: null
+  source_url: https://media.nhsbsa.nhs.uk/press-releases/4fd8b2fe-9040-4e8e-93bf-7fb5c3603fc4/nhs-healthy-start-payments-increase-from-april-2026
+  source_org: NHSBSA
+  confidence: secondary
+  checked_at: "2026-08-11"
+  notes: First uplift since April 2021 (was £4.25/£8.50) — NHSBSA press release; exact figures cross-checked via secondary source.
+  history:
+    - "£4.25 / £8.50 from 2021-04 to 2026-04"
+
+- id: free_school_meals_threshold
+  name: Free school meals eligibility (England)
+  category: benefits
+  value: "£7,400/year net earned income threshold — ABOLISHED from Sept 2026: all Universal Credit households eligible"
+  unit: per year
+  valid_from: "2018-04-01"
+  valid_to: "2026-08-31"
+  source_url: https://www.gov.uk/government/publications/free-school-meals-expansion-impact-on-poverty-levels/free-school-meals-expansion-to-all-children-on-universal-credit-impact-on-individual-and-child-poverty-levels-and-number-of-children-in-households-r
+  source_org: DfE / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: From September 2026 eligibility expands to all children in UC families — major change.
+  history:
+    - "£7,400 threshold from 2018-04-01"
+
+- id: state_pension_deferral
+  name: New State Pension deferral rate
+  category: pensions
+  value: "1% per 9 weeks deferred (~5.8%/year) · minimum 9 weeks"
+  unit: increase rate
+  valid_from: "2016-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/deferring-state-pension
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: For those reaching State Pension age on/after 6 Apr 2016. No lump-sum option under new State Pension.
+  history:
+    - "Old scheme (pre-2016): 1% per 5 weeks with lump-sum option"
+
+- id: pension_credit_savings_credit
+  name: Pension Credit savings credit
+  category: benefits
+  value: "Max £17.96/week single · £20.10/week couple"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Only for those who reached State Pension age before 6 April 2016.
+  history:
+    - "£17.30 / £19.36 from 2025-04-07"
+
+- id: legacy_benefit_migration_status
+  name: Legacy benefits → Universal Credit migration (status)
+  category: benefits
+  value: "Income-based JSA and Income Support ended 1 Apr 2026 · tax credits ended Apr 2025 · income-related ESA and Housing Benefit in final migration phase"
+  unit: status
+  valid_from: "2026-04-01"
+  valid_to: null
+  source_url: https://www.gov.uk/guidance/tax-credits-and-some-benefits-are-ending-move-to-universal-credit
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Migration notice deadlines apply — transitional protection lost if missed.
+  history:
+    - "Tax credits closed 2025-04-05"
+    - "ESA migration notices from 2024-09"
+
+- id: premium_bonds_rate
+  name: Premium Bonds prize fund rate
+  category: savings
+  value: "3.80% annual prize fund rate · odds 22,000 to 1 per £1 Bond"
+  unit: rate / odds
+  valid_from: "2026-07-01"
+  valid_to: null
+  source_url: https://nsandi-corporate.com/news-research/news/improved-rates-premium-bonds-and-four-other-nsi-savings-accounts
+  source_org: NS&I
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Up from 3.30% (April 2026 draw); changes at NS&I discretion.
+  history:
+    - "3.30%, 23,000:1 from 2026-04 draw"
+    - "3.60% from 2025-08 draw"
+
+- id: help_to_buy_isa_status
+  name: Help to Buy ISA (status)
+  category: savings
+  value: "Closed to new accounts · existing holders can pay in until 30 Nov 2029 · 25% bonus (max £3,000) claimable until 1 Dec 2030"
+  unit: status
+  valid_from: "2019-11-30"
+  valid_to: "2030-12-01"
+  source_url: https://www.moneyhelper.org.uk/en/savings/types-of-savings/a-guide-to-help-to-buy-isas
+  source_org: MoneyHelper (MaPS)
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Home price caps £250k (£450k London) unchanged.
+  history:
+    - "Open to new accounts Dec 2015 – Nov 2019"
+
+- id: fscs_protection_limit
+  name: FSCS deposit protection limit
+  category: savings
+  value: "£120,000 per person per authorised firm · temporary high balances up to £1.4m for 6 months"
+  unit: per person per firm
+  valid_from: "2025-12-01"
+  valid_to: null
+  source_url: https://www.fscs.org.uk/check/check-your-money-is-protected/
+  source_org: FSCS / PRA
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Raised from £85,000 on 1 December 2025. Joint accounts protected to £120k each.
+  history:
+    - "£85,000 from 2017 to 2025-11-30"
+    - "£75,000 from 2015 to 2017"
+
+- id: boe_inflation_latest
+  name: Inflation — target and latest CPI
+  category: other
+  value: "Target 2% · latest CPI 2.6% (12 months to June 2026)"
+  unit: annual rate
+  valid_from: "2026-07-22"
+  valid_to: null
+  source_url: https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/june2026
+  source_org: ONS / Bank of England
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: July 2026 figure due mid-August 2026 — high-frequency update metric.
+  history:
+    - "2.8% (May 2026)"
+
+- id: broadband_social_tariffs
+  name: Broadband social tariffs
+  category: other
+  value: "£10–£24/month · 35+ tariffs from 30+ providers"
+  unit: per month range
+  valid_from: "2026-08-11"
+  valid_to: null
+  source_url: https://www.ofcom.org.uk/phones-and-broadband/saving-money/social-tariffs
+  source_org: Ofcom
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: For households on UC, Pension Credit and other qualifying benefits; no mid-contract rises or exit fees.
+  history:
+    - "Typically £10–£20 range in 2023–24"
+
+- id: home_insulation_schemes
+  name: Current home insulation/upgrade schemes
+  category: other
+  value: "GBIS closed Mar 2026 · ECO4 winding down (to 31 Dec 2026) · Warm Homes Plan now main route: Local Grant (via councils), Boiler Upgrade Scheme, Social Housing Fund"
+  unit: status
+  valid_from: "2026-04-01"
+  valid_to: null
+  source_url: https://www.gov.uk/government/publications/warm-homes-plan/warm-homes-plan-html
+  source_org: DESNZ
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: £15bn Warm Homes Plan replaces supplier-obligation schemes; consumer loans phase in from 2026.
+  history:
+    - "GBIS + ECO4 from 2023 to Mar 2026"
+
+- id: mot_fee_max
+  name: Maximum MOT test fee (car)
+  category: other
+  value: "£54.85"
+  unit: per test
+  valid_from: "2010-04-01"
+  valid_to: null
+  source_url: https://www.gov.uk/getting-an-mot/mot-test-fees
+  source_org: DVSA / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Statutory maximum unchanged since 2010; garages may charge less; no VAT.
+  history:
+    - "£50.35 in 2009"
+
+- id: bank_holidays_2027
+  name: Bank holidays 2027 (England & Wales)
+  category: other
+  value: "8 days: 1 Jan · 26 Mar · 29 Mar · 3 May · 31 May · 30 Aug · 27 Dec · 28 Dec (Christmas/Boxing Day substitutes)"
+  unit: days
+  valid_from: "2027-01-01"
+  valid_to: "2027-12-31"
+  source_url: https://www.gov.uk/bank-holidays
+  source_org: gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Christmas Day and Boxing Day 2027 fall on a weekend, so substitute days apply.
+  history:
+    - "8 days in 2026 and 2025"

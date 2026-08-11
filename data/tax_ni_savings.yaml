@@ -1,0 +1,554 @@
+# LODESTONE seed data — tax / NI / savings / pensions (2026/27 tax year)
+# Collected 2026-08-11 from official sources. confidence: verified = checked against official page.
+
+- id: income_tax_personal_allowance
+  name: Income Tax Personal Allowance
+  category: tax
+  value: "£12,570"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/income-tax-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Tapered £1 per £2 of adjusted net income over £100,000 (nil at £125,140). Frozen since April 2021; freeze extended to April 2031 at Autumn Budget 2025.
+  history:
+    - "£12,570 from 2021-04-06 (unchanged since)"
+    - "£12,500 from 2019-04-06"
+
+- id: income_tax_basic_rate
+  name: Income Tax basic rate (England, Wales & NI)
+  category: tax
+  value: "20% on taxable income £0–£37,700 (total income £12,571–£50,270)"
+  unit: rate / band
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/income-tax-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Scotland has different rates and bands on non-savings income. Band frozen to April 2031.
+  history:
+    - "20% / £37,700 unchanged 2023/24–2025/26"
+
+- id: income_tax_higher_rate
+  name: Income Tax higher rate
+  category: tax
+  value: "40% on £50,271–£125,140"
+  unit: rate / band
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/income-tax-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Threshold frozen until April 2031 (Autumn Budget 2025). Scotland differs.
+  history:
+    - "Same threshold 2023/24–2025/26"
+
+- id: income_tax_additional_rate
+  name: Income Tax additional rate
+  category: tax
+  value: "45% over £125,140"
+  unit: rate / threshold
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/income-tax-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Threshold cut from £150,000 in April 2023, unchanged since. Scotland top rate 48%.
+  history:
+    - "45% over £125,140 from 2023-04-06"
+    - "45% over £150,000 before 2023-04-06"
+
+- id: marriage_allowance
+  name: Marriage Allowance (transferable Personal Allowance)
+  category: tax
+  value: "£1,260"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/marriage-allowance
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Reduces recipient's tax by up to £252/year. Static while the Personal Allowance is frozen.
+  history:
+    - "£1,260 from 2021-04-06 (unchanged since)"
+
+- id: personal_savings_allowance
+  name: Personal Savings Allowance
+  category: savings
+  value: "Basic rate £1,000 · Higher rate £500 · Additional rate £0"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/apply-tax-free-interest-on-savings
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Separate 0% starting rate for savings on up to £5,000 for low earners. Unchanged since April 2016.
+  history:
+    - "Unchanged since 2016-04-06"
+
+- id: dividend_allowance
+  name: Dividend Allowance
+  category: tax
+  value: "£500"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/tax-on-dividends
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Unchanged for 2026/27.
+  history:
+    - "£500 from 2024-04-06"
+    - "£1,000 from 2023-04-06"
+    - "£2,000 from 2018-04-06"
+
+- id: dividend_tax_rates
+  name: Dividend tax rates
+  category: tax
+  value: "Basic 10.75% · Higher 35.75% · Additional 39.35%"
+  unit: rates
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: CHANGED April 2026 — basic and higher rates each rose 2 percentage points (Autumn Budget 2025); additional rate unchanged.
+  history:
+    - "8.75% / 33.75% / 39.35% from 2022-04-06 to 2026-04-05"
+
+- id: cgt_annual_exempt_amount
+  name: Capital Gains Tax annual exempt amount
+  category: tax
+  value: "£3,000"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/capital-gains-tax/rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Trusts £1,500.
+  history:
+    - "£3,000 from 2024-04-06"
+    - "£6,000 from 2023-04-06"
+    - "£12,300 from 2020-04-06"
+
+- id: cgt_rates
+  name: Capital Gains Tax rates
+  category: tax
+  value: "18% (basic-rate taxpayer) / 24% (higher-rate); residential property same; Business Asset Disposal Relief 18%"
+  unit: rates
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/capital-gains-tax/rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Main and residential rates aligned since 30 Oct 2024. BADR rose to 18% from 6 April 2026 (14% in 2025/26, 10% before).
+  history:
+    - "Main 10%/20%, residential 18%/24% until 2024-10-29"
+    - "Aligned 18%/24% from 2024-10-30"
+
+- id: iht_nil_rate_band
+  name: Inheritance Tax nil rate band
+  category: tax
+  value: "£325,000"
+  unit: per estate
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/inheritance-tax
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: IHT rate 40% (36% with 10%+ to charity). Frozen since April 2009; freeze extended to April 2030.
+  history:
+    - "£325,000 from 2009-04-06 (unchanged since)"
+
+- id: iht_residence_nil_rate_band
+  name: IHT residence nil rate band
+  category: tax
+  value: "£175,000"
+  unit: per estate
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/inheritance-tax/passing-on-home
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Combined threshold up to £500,000 when home passes to direct descendants; tapers £1 per £2 over £2m estate. Frozen since April 2020.
+  history:
+    - "£175,000 from 2020-04-06"
+    - "£150,000 from 2019-04-06"
+
+- id: corporation_tax_rates
+  name: Corporation Tax rates
+  category: tax
+  value: "Main 25% (profits over £250,000) · Small profits 19% (up to £50,000) · Marginal relief between"
+  unit: rates / thresholds
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/corporation-tax-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Unchanged since 1 April 2023. Thresholds divided by number of associated companies.
+  history:
+    - "Same since 2023-04-01"
+    - "19% flat 2017-04-01 to 2023-03-31"
+
+- id: vat_rates
+  name: VAT rates
+  category: tax
+  value: "Standard 20% · Reduced 5% · Zero 0%"
+  unit: rates
+  valid_from: "2011-01-04"
+  valid_to: null
+  source_url: https://www.gov.uk/vat-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Standard rate 20% since 4 January 2011.
+  history:
+    - "17.5% from 2010-01-01"
+    - "15% from 2008-12-01"
+
+- id: vat_registration_threshold
+  name: VAT registration threshold
+  category: tax
+  value: "£90,000"
+  unit: taxable turnover per 12 months
+  valid_from: "2024-04-01"
+  valid_to: null
+  source_url: https://www.gov.uk/vat-registration/when-to-register
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Deregistration threshold £88,000 (secondary confirmation).
+  history:
+    - "£85,000 from 2017-04-01 to 2024-03-31"
+
+- id: ni_class1_employee_rates
+  name: National Insurance Class 1 employee rates
+  category: ni
+  value: "8% main rate · 2% above upper earnings limit"
+  unit: rates
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Unchanged since the 6 April 2024 cut.
+  history:
+    - "8%/2% from 2024-04-06"
+    - "10%/2% from 2024-01-06"
+    - "12%/2% from 2023-04-06"
+
+- id: ni_class1_primary_threshold
+  name: NI Class 1 primary threshold
+  category: ni
+  value: "£242/week (£12,570/year)"
+  unit: per week / per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Aligned with the Personal Allowance; frozen until April 2031.
+  history:
+    - "£242/week since 2022-07-06"
+
+- id: ni_class1_upper_earnings_limit
+  name: NI Class 1 upper earnings limit
+  category: ni
+  value: "£967/week (£50,270/year)"
+  unit: per week / per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Aligned with the higher-rate threshold; frozen until April 2031.
+  history:
+    - "£967/week since 2021-04-06"
+
+- id: ni_class1_employer
+  name: NI Class 1 employer rate and secondary threshold
+  category: ni
+  value: "15% above £96/week (£5,000/year)"
+  unit: rate / threshold
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: 0% up to £967/week for under-21s, apprentices under 25, veterans, freeport employees.
+  history:
+    - "15% / £5,000 from 2025-04-06"
+    - "13.8% / £9,100 in 2024/25 and earlier"
+
+- id: ni_employment_allowance
+  name: Employment Allowance
+  category: ni
+  value: "£10,500"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: £100,000 eligibility cap removed from April 2025.
+  history:
+    - "£10,500 from 2025-04-06"
+    - "£5,000 from 2022-04-06"
+    - "£4,000 from 2020-04-06"
+
+- id: ni_class4_self_employed
+  name: NI Class 4 (self-employed) rates and limits
+  category: ni
+  value: "6% on profits £12,570–£50,270 · 2% above"
+  unit: rates / limits
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/self-employed-national-insurance-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Limits aligned with income tax thresholds; frozen until April 2031.
+  history:
+    - "6%/2% from 2024-04-06"
+    - "9%/2% in 2023/24"
+
+- id: ni_class2
+  name: NI Class 2 (self-employed) status
+  category: ni
+  value: "Abolished as compulsory; treated as paid if profits ≥ £7,105; voluntary rate £3.65/week"
+  unit: status / per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/self-employed-national-insurance-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Compulsory Class 2 abolished April 2024; below the small profits threshold you can pay voluntarily to protect your record.
+  history:
+    - "Voluntary £3.50/week, threshold £6,845 in 2025/26"
+    - "£3.45/week, £6,725 in 2024/25"
+
+- id: isa_annual_allowance
+  name: ISA annual allowance
+  category: savings
+  value: "£20,000"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/individual-savings-accounts/how-isas-work
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: From 6 April 2027 the cash ISA element is capped at £12,000/year for under-65s (overall £20,000 unchanged).
+  history:
+    - "£20,000 from 2017-04-06 (unchanged since)"
+
+- id: lifetime_isa
+  name: Lifetime ISA allowance and bonus
+  category: savings
+  value: "£4,000/year · 25% government bonus (max £1,000/year)"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/lifetime-isa
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Open before 40, pay in until 50; counts within the £20,000 overall allowance.
+  history:
+    - "Unchanged since 2017 launch"
+
+- id: junior_isa_allowance
+  name: Junior ISA allowance
+  category: savings
+  value: "£9,000"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/junior-individual-savings-accounts
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Confirmed for 2026/27 on gov.uk.
+  history:
+    - "£9,000 from 2020-04-06"
+    - "£4,368 in 2019/20"
+
+- id: pension_annual_allowance
+  name: Pension annual allowance
+  category: pensions
+  value: "£60,000 (MPAA £10,000; taper to £10,000 minimum from £260,000 adjusted income)"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/rates-and-allowances-pension-schemes/pension-schemes-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Unchanged since April 2023. Lifetime allowance abolished April 2024 (replaced by lump sum allowances).
+  history:
+    - "£60,000 / £10,000 from 2023-04-06"
+    - "£40,000 / £4,000 in 2022/23"
+
+- id: state_pension_new_full_weekly
+  name: New State Pension (full weekly rate)
+  category: pensions
+  value: "£241.30"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Triple-lock uprating of 4.8% (earnings). About £12,548/year.
+  history:
+    - "£230.25 from 2025-04-07"
+    - "£221.20 from 2024-04-08"
+    - "£203.85 from 2023-04-10"
+
+- id: state_pension_basic_full_weekly
+  name: Basic (old) State Pension (full weekly rate)
+  category: pensions
+  value: "£184.90"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: For those who reached State Pension age before 6 April 2016.
+  history:
+    - "£176.45 from 2025-04-07"
+    - "£169.50 from 2024-04-08"
+
+- id: state_pension_age
+  name: State Pension age
+  category: pensions
+  value: "66→67 transition in progress (April 2026 – April 2028); 68 scheduled 2044–46"
+  unit: years
+  valid_from: "2026-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/government/publications/state-pension-age-timetable/state-pension-age-timetable
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Born 6 Mar 1961 – 5 Apr 1977 reach SPA at 67. The 67→68 timetable is under review.
+  history:
+    - "66 for all from Oct 2020 to Apr 2026"
+    - "65→66 phased 2018–2020"
+
+- id: auto_enrolment_thresholds
+  name: Auto-enrolment earnings trigger and qualifying band
+  category: pensions
+  value: "Trigger £10,000 · Qualifying band £6,240–£50,270"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-202627/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-202627
+  source_org: DWP
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: All frozen at 2025/26 levels pending the Pensions Commission. Trigger frozen at £10,000 since 2014/15.
+  history:
+    - "Same in 2025/26, 2024/25, 2023/24"
+
+- id: trading_and_property_allowance
+  name: Trading allowance and property allowance
+  category: tax
+  value: "£1,000 each"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Separate £1,000 for each; unchanged since 6 April 2017.
+  history:
+    - "£1,000 / £1,000 from 2017-04-06"
+
+- id: rent_a_room_relief_limit
+  name: Rent a Room scheme threshold
+  category: tax
+  value: "£7,500"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/rent-room-in-your-home/the-rent-a-room-scheme
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Halved to £3,750 if income is shared. Unchanged since April 2016.
+  history:
+    - "£7,500 from 2016-04-06"
+    - "£4,250 before 2016"
+
+- id: mileage_allowance_amap
+  name: Approved mileage allowance payments (cars & vans)
+  category: tax
+  value: "55p/mile first 10,000 miles · 25p/mile after · motorcycles 24p · bicycles 20p"
+  unit: pence per mile
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/tax-relief-for-employees/vehicles-you-use-for-work
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: CHANGED — car/van rate rose from 45p to 55p (first 10,000 miles) from 6 April 2026.
+  history:
+    - "45p/25p from 2011-04-06 to 2026-04-05"
+    - "40p/25p before 2011"
+
+- id: boe_base_rate
+  name: Bank of England Bank Rate
+  category: other
+  value: "3.75%"
+  unit: rate
+  valid_from: "2025-12-18"
+  valid_to: null
+  source_url: https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate
+  source_org: Bank of England
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Cut to 3.75% on 18 Dec 2025; held on 30 Jul 2026. Next decision 17 Sep 2026.
+  history:
+    - "4.00% from 2025-08-07"
+    - "4.25% from 2025-05-08"
+    - "4.50% from 2025-02-06"
+
+- id: sdlt_residential_bands
+  name: Stamp Duty Land Tax residential bands (England & NI)
+  category: tax
+  value: "0% to £125k · 2% to £250k · 5% to £925k · 10% to £1.5m · 12% above; first-time buyers 0% to £300k, 5% to £500k; +5% additional property; +2% non-resident"
+  unit: rates by band
+  valid_from: "2025-04-01"
+  valid_to: null
+  source_url: https://www.gov.uk/stamp-duty-land-tax/residential-property-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Post-April 2025 permanent bands. Scotland (LBTT) and Wales (LTT) differ.
+  history:
+    - "0% to £250,000 and FTB £425k/£625k from 2022-09-23 to 2025-03-31"

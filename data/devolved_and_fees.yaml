@@ -1,0 +1,314 @@
+# LODESTONE expansion wave 1 — devolved taxes, childcare, official fees (2026/27)
+# Collected 2026-08-11 from official sources.
+
+- id: scotland_income_tax_bands
+  name: Scottish income tax bands and rates
+  category: tax
+  value: "Starter 19% £12,571–£16,537 · Basic 20% to £29,526 · Intermediate 21% to £43,662 · Higher 42% to £75,000 · Advanced 45% to £125,140 · Top 48% above"
+  unit: rates / bands
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/scottish-income-tax
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Applies to non-savings, non-dividend income. Starter/basic tops uprated ~7.4%; higher/advanced/top thresholds frozen. Personal Allowance £12,570 as rUK.
+  history:
+    - "Starter to £15,397, Basic to £27,491 from 2025-04-06"
+    - "Advanced band introduced 2024-04-06"
+
+- id: scotland_lbtt_residential
+  name: LBTT residential bands (Scotland)
+  category: tax
+  value: "0% to £145k · 2% to £250k · 5% to £325k · 10% to £750k · 12% above; first-time buyer nil-rate £175k; ADS surcharge 8%"
+  unit: rates by band
+  valid_from: "2021-04-01"
+  valid_to: null
+  source_url: https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property
+  source_org: Revenue Scotland
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Main bands unchanged since April 2021. ADS 8% on additional dwellings from 5 Dec 2024.
+  history:
+    - "ADS 6% from 2022-12-16"
+    - "ADS 4% from 2019-01-25"
+
+- id: wales_ltt_residential
+  name: Land Transaction Tax residential bands (Wales)
+  category: tax
+  value: "Main: 0% to £225k · 6% to £400k · 7.5% to £750k · 10% to £1.5m · 12% above. Higher rates (additional property): 5%–17% by band"
+  unit: rates by band
+  valid_from: "2024-12-11"
+  valid_to: null
+  source_url: https://www.gov.wales/land-transaction-tax-rates-and-bands
+  source_org: Welsh Government / WRA
+  confidence: secondary
+  checked_at: "2026-08-11"
+  notes: Main bands verified on gov.wales (since Oct 2022). Higher rates rose 1pp from 11 Dec 2024 — corroborated via Welsh Government announcement (page extraction showed older table, hence secondary). No first-time buyer relief in Wales.
+  history:
+    - "Higher rates 1pp lower from 2022-10-10"
+    - "Main 0% band raised to £225k from 2022-10-10"
+
+- id: wales_income_tax
+  name: Welsh rates of income tax
+  category: tax
+  value: "Welsh rates set at 10p — overall rates match England/NI (20%/40%/45%)"
+  unit: rates
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/welsh-income-tax
+  source_org: gov.uk / Welsh Government
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Kept at 10p every year since devolution (April 2019); tax code prefix C.
+  history:
+    - "10p (matching rUK) every year since 2019-04-06"
+
+- id: scottish_child_payment
+  name: Scottish Child Payment
+  category: benefits
+  value: "£28.20 per week per child"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.mygov.scot/scottish-child-payment
+  source_org: Social Security Scotland
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Each child under 16, families on qualifying benefits; paid 4-weekly.
+  history:
+    - "£27.15 from 2025-04-07"
+    - "£26.70 from 2024-04-08"
+
+- id: tax_free_childcare
+  name: Tax-Free Childcare top-up
+  category: other
+  value: "20% top-up (£2 per £8) · max £2,000/year per child · £4,000/year disabled child"
+  unit: per year per child
+  valid_from: "2017-04-28"
+  valid_to: null
+  source_url: https://www.gov.uk/tax-free-childcare
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Limits unchanged since 2017 launch (not inflation-linked). Child under 12 (17 if disabled); each parent earning under £100k.
+  history:
+    - "Unchanged since 2017-04-28"
+
+- id: free_childcare_hours_england
+  name: Free childcare hours (England, working parents)
+  category: other
+  value: "30 hours/week term-time from 9 months to 4 years (working parents) · universal 15 hours for 3–4s · 15 hours for eligible 2s"
+  unit: hours per week
+  valid_from: "2025-09-01"
+  valid_to: null
+  source_url: https://www.gov.uk/free-childcare-if-working
+  source_org: DfE / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Full 30-hour expansion completed September 2025. Earnings floor ~16h/week at NMW; £100k ceiling each parent.
+  history:
+    - "15 hours for 9-month-olds+ of working parents from 2024-09-01"
+    - "30 hours limited to 3–4s before 2024-04-01"
+
+- id: hmrc_advisory_fuel_rates
+  name: HMRC advisory fuel rates (company cars)
+  category: tax
+  value: "Petrol 14p/17p/26p · Diesel 15p/17p/23p · LPG 11p/13p/21p (by engine size) · Electric 7p home / 15p public"
+  unit: pence per mile
+  valid_from: "2026-06-01"
+  valid_to: "2026-08-31"
+  source_url: https://www.gov.uk/guidance/advisory-fuel-rates
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Reviewed quarterly (1 Mar/Jun/Sep/Dec) — next revision 1 September 2026. Electric rate now split home vs public charging.
+  history:
+    - "Single electric advisory rate 7p during 2025"
+
+- id: ved_first_year_rates
+  name: Vehicle tax (VED) first-year rates by CO2
+  category: tax
+  value: "0g/km £10 · 1–50 £115 · 51–75 £135 · 76–90 £280 · 91–100 £365 · 111–130 £455 · 151–170 £1,410 · 191–225 £3,420 · over 255 £5,690"
+  unit: one-off first-year rate
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/vehicle-tax-rate-tables
+  source_org: DVLA / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Cars registered on/after 1 Apr 2017. Non-RDE2 diesels pay one band higher. Zero-emission first-year rate frozen at £10 to 2029/30.
+  history:
+    - "0g £10, over 255 £5,490 from 2025-04-01"
+    - "0g £0, over 255 £2,745 from 2024-04-01"
+
+- id: ev_grants
+  name: Live electric vehicle grants
+  category: other
+  value: "Electric Car Grant: up to £3,750 (Band 1) / £1,500 (Band 2) at point of sale · Plug-in Van Grant: up to £2,500 small / £5,000 large vans"
+  unit: discount
+  valid_from: "2025-07-16"
+  valid_to: null
+  source_url: https://www.gov.uk/plug-in-vehicle-grants
+  source_org: DfT / OZEV
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: ECG returned July 2025 after 2022 abolition; car RRP cap ~£37,000; dealer applies discount. Funding announced through 2026/27.
+  history:
+    - "No car purchase grant 2022-06-14 to 2025-07-15"
+
+- id: help_to_save
+  name: Help to Save scheme
+  category: savings
+  value: "50% bonus (50p per £1) · max £50/month · max bonus £1,200 over 4 years"
+  unit: bonus rate
+  valid_from: "2025-04-01"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/get-help-savings-low-income
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Eligibility expanded April 2025 — UC claimants with £1+ take-home pay. Scheme extended to April 2027.
+  history:
+    - "Eligibility required 16h at NMW equivalent before 2025-04-01"
+
+- id: pension_lump_sum_allowances
+  name: Pension lump sum allowances (post-LTA)
+  category: pensions
+  value: "Lump Sum Allowance £268,275 · Lump Sum & Death Benefit Allowance £1,073,100"
+  unit: lifetime
+  valid_from: "2024-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/tax-on-your-private-pension/lump-sum-allowance
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Regime replacing the abolished Lifetime Allowance. Protected allowances can give higher amounts.
+  history:
+    - "Lifetime Allowance £1,073,100 before 2024-04-06"
+
+- id: nhs_prescription_charge_england
+  name: NHS prescription charge (England)
+  category: other
+  value: "£9.90 per item · PPC £32.05 (3-month) / £114.50 (12-month) · HRT PPC £19.80"
+  unit: per item
+  valid_from: "2024-05-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.nhsbsa.nhs.uk/help-nhs-prescription-costs/nhs-prescription-prepayment-certificate-ppc
+  source_org: NHSBSA
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Frozen at £9.90 for 2026/27 — second consecutive freeze. Free in Scotland, Wales and NI.
+  history:
+    - "£9.90 from 2024-05-01 (frozen since)"
+    - "£9.65 from 2023-04-01"
+
+- id: nhs_dental_charges_england
+  name: NHS dental charges (England)
+  category: other
+  value: "Band 1 £27.90 · Band 2 £76.60 · Band 3 £332.10 · urgent £27.90"
+  unit: per course of treatment
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/
+  source_org: NHS England
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: ~1.7% uprating vs 2025/26.
+  history:
+    - "£27.40/£75.30/£326.70 from 2025-04-01"
+    - "£26.80/£73.50/£319.10 from 2024-04-01"
+
+- id: probate_fee
+  name: Probate application fee (England & Wales)
+  category: other
+  value: "£526 (estates over £5,000) · free for estates £5,000 or less"
+  unit: per application
+  valid_from: "2026-07-13"
+  valid_to: null
+  source_url: https://www.gov.uk/applying-for-probate/fees
+  source_org: HMCTS / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Rose 75% from £300 on 13 July 2026. Help with Fees remission available.
+  history:
+    - "£300 from 2024-05-01"
+    - "£273 from 2022-01-26"
+
+- id: dbs_check_fees
+  name: DBS check fees
+  category: other
+  value: "Basic £21.50 · Standard £21.50 · Enhanced £49.50 (incl. barred lists)"
+  unit: per check
+  valid_from: "2024-12-01"
+  valid_to: null
+  source_url: https://www.gov.uk/guidance/dbs-check-requests-guidance-for-employers
+  source_org: DBS / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Fees reduced 1 Dec 2024. Volunteer standard/enhanced checks free; Update Service £16/year.
+  history:
+    - "Basic £18, Standard £18, Enhanced £38 before 2024-12-01"
+
+- id: passport_fees
+  name: UK passport fees (standard)
+  category: other
+  value: "Adult online £102 · child online £66.50 · adult paper £115.50 · child paper £80"
+  unit: per passport
+  valid_from: "2026-04-01"
+  valid_to: null
+  source_url: https://www.gov.uk/passport-fees
+  source_org: HM Passport Office
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Verified on gov.uk; April effective date approximate (fees have risen each April since 2024).
+  history:
+    - "Adult online £94.50 from 2025-04-10"
+    - "Adult online £88.50 from 2024-04-11"
+
+- id: driving_test_fees
+  name: Driving test fees (car)
+  category: other
+  value: "Theory £23 · practical £62 weekday / £75 evening-weekend"
+  unit: per test
+  valid_from: "2014-10-01"
+  valid_to: null
+  source_url: https://www.gov.uk/book-driving-test
+  source_org: DVSA / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Theory fee unchanged since Oct 2014.
+  history:
+    - "Theory £25 before 2014-10-01"
+
+- id: companies_house_fees
+  name: Companies House fees
+  category: other
+  value: "Digital incorporation £100 (paper £124) · confirmation statement £50 digital (£110 paper)"
+  unit: per filing
+  valid_from: "2026-02-01"
+  valid_to: null
+  source_url: https://www.gov.uk/government/publications/companies-house-fees/companies-house-fees
+  source_org: Companies House
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Second major rise in two years (1 Feb 2026), funding ECCTA reforms incl. identity verification.
+  history:
+    - "Digital incorporation £50, CS £34 from 2024-05-01"
+    - "Digital incorporation £12, CS £13 before 2024-05-01"
+
+- id: statutory_redundancy_pay
+  name: Statutory redundancy pay caps
+  category: other
+  value: "Weekly pay cap £751 · maximum total award £22,530"
+  unit: caps
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/redundancy-your-rights/redundancy-pay
+  source_org: DBT / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Max = 20 years × 1.5 weeks × £751. Redundancy pay under £30,000 is tax-free.
+  history:
+    - "£719 / £21,570 from 2025-04-06"
+    - "£700 / £21,000 from 2024-04-06"

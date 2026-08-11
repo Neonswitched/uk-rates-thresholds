@@ -1,0 +1,515 @@
+# LODESTONE seed data — wages / benefits / energy / student loans / misc (2026/27)
+
+- id: national_living_wage
+  name: National Living Wage (21+)
+  category: wages
+  value: "£12.71"
+  unit: per hour
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/national-minimum-wage-rates
+  source_org: gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Workers aged 21 and over; rates change every 1 April.
+  history:
+    - "£12.21 from 2025-04-01"
+    - "£11.44 from 2024-04-01"
+
+- id: nmw_18_20
+  name: National Minimum Wage (18–20)
+  category: wages
+  value: "£10.85"
+  unit: per hour
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/national-minimum-wage-rates
+  source_org: gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Government intends to converge this band with the NLW over time.
+  history:
+    - "£10.00 from 2025-04-01"
+    - "£8.60 from 2024-04-01"
+
+- id: nmw_16_17
+  name: National Minimum Wage (16–17)
+  category: wages
+  value: "£8.00"
+  unit: per hour
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/national-minimum-wage-rates
+  source_org: gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Workers under 18 above school leaving age.
+  history:
+    - "£7.55 from 2025-04-01"
+    - "£6.40 from 2024-04-01"
+
+- id: apprentice_rate
+  name: Apprentice minimum wage rate
+  category: wages
+  value: "£8.00"
+  unit: per hour
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/national-minimum-wage-rates
+  source_org: gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Apprentices under 19, or 19+ in first year; same as under-18 rate.
+  history:
+    - "£7.55 from 2025-04-01"
+    - "£6.40 from 2024-04-01"
+
+- id: accommodation_offset
+  name: NMW accommodation offset
+  category: wages
+  value: "£11.10/day (£77.70/week)"
+  unit: per day
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/national-minimum-wage-accommodation
+  source_org: gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Maximum employer-provided accommodation can count toward NMW pay.
+  history:
+    - "£10.66/day from 2025-04-01"
+    - "£9.99/day from 2024-04-01"
+
+- id: statutory_sick_pay_weekly
+  name: Statutory Sick Pay
+  category: benefits
+  value: "£123.25"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Up to 28 weeks.
+  history:
+    - "£118.75 from 2025-04-06"
+    - "£116.75 from 2024-04-06"
+
+- id: statutory_maternity_pay
+  name: Statutory Maternity Pay
+  category: benefits
+  value: "First 6 weeks 90% of earnings; then lower of £194.32/week or 90% for 33 weeks"
+  unit: per week
+  valid_from: "2026-04-05"
+  valid_to: "2027-04-03"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Family-leave statutory rates change the first Sunday in April.
+  history:
+    - "£187.18 from 2025-04-06"
+    - "£184.03 from 2024-04-07"
+
+- id: statutory_paternity_pay
+  name: Statutory Paternity Pay
+  category: benefits
+  value: "£194.32/week (or 90% of earnings if lower)"
+  unit: per week
+  valid_from: "2026-04-05"
+  valid_to: "2027-04-03"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Up to 2 weeks; same standard rate as SMP.
+  history:
+    - "£187.18 from 2025-04-06"
+
+- id: maternity_allowance
+  name: Maternity Allowance (standard rate)
+  category: benefits
+  value: "£194.32/week (or 90% of earnings if lower)"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Up to 39 weeks, for self-employed or those not qualifying for SMP.
+  history:
+    - "£187.18 from 2025-04-07"
+
+- id: child_benefit_rates
+  name: Child Benefit weekly rates
+  category: benefits
+  value: "Eldest/only child £27.05 · Additional children £17.90 each"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/child-benefit/what-youll-get
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: ""
+  history:
+    - "£26.05 / £17.25 from 2025-04-07"
+    - "£25.60 / £16.95 from 2024-04-08"
+
+- id: hicbc_threshold
+  name: High Income Child Benefit Charge thresholds
+  category: benefits
+  value: "Charge starts £60,000 · Full clawback £80,000 (1% per £200 over)"
+  unit: adjusted net income per year
+  valid_from: "2024-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/child-benefit-tax-charge
+  source_org: HMRC / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Based on individual income, not household. Unchanged for 2026/27.
+  history:
+    - "£50,000–£60,000 (1% per £100) until 2024-04-05"
+
+- id: universal_credit_standard_allowances
+  name: Universal Credit standard allowances
+  category: benefits
+  value: "Single u25 £338.58 · Single 25+ £424.90 · Couple u25 £528.34 · Couple 25+ £666.97"
+  unit: per month
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: 6.2% rise (above inflation, Universal Credit Act 2025 guarantee).
+  history:
+    - "£316.98/£400.14/£497.55/£628.10 from 2025-04-07"
+    - "£311.68/£393.45/£489.23/£617.60 from 2024-04-08"
+
+- id: uc_work_allowances
+  name: Universal Credit work allowances
+  category: benefits
+  value: "£710/month (no housing costs) · £427/month (with housing costs)"
+  unit: per month
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/universal-credit/how-your-wages-affect-your-payments
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Only for claimants with children or limited capability for work.
+  history:
+    - "£684 / £411 from 2025-04-07"
+    - "£673 / £404 from 2024-04-08"
+
+- id: uc_taper_rate
+  name: Universal Credit taper rate
+  category: benefits
+  value: "55% (55p reduction per £1 earned above work allowance)"
+  unit: rate
+  valid_from: "2021-11-24"
+  valid_to: null
+  source_url: https://www.gov.uk/universal-credit/how-your-wages-affect-your-payments
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Unchanged since reduced from 63% in November 2021.
+  history:
+    - "63% until 2021-11-23"
+
+- id: benefit_cap
+  name: Benefit cap
+  category: benefits
+  value: "London: £25,323 (couple/with children) / £16,967 (single) · Outside: £22,020 / £14,753"
+  unit: per year
+  valid_from: "2023-04-10"
+  valid_to: null
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Frozen — same levels confirmed for 2026/27.
+  history:
+    - "£23,000/£15,410/£20,000/£13,400 until April 2023"
+
+- id: carers_allowance
+  name: Carer's Allowance
+  category: benefits
+  value: "£86.45/week · earnings limit £204/week"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Earnings limit pegged to 16 hours at the National Living Wage.
+  history:
+    - "£83.30 / £196 from 2025-04-07"
+    - "£81.90 / £151 from 2024-04-08"
+
+- id: pip_daily_living
+  name: PIP daily living component
+  category: benefits
+  value: "Standard £76.70 · Enhanced £114.60"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: 3.8% CPI uprating.
+  history:
+    - "£73.90 / £110.40 from 2025-04-07"
+
+- id: pip_mobility
+  name: PIP mobility component
+  category: benefits
+  value: "Standard £30.30 · Enhanced £80.00"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: ""
+  history:
+    - "£29.20 / £77.05 from 2025-04-07"
+
+- id: attendance_allowance
+  name: Attendance Allowance
+  category: benefits
+  value: "Lower £76.70 · Higher £114.60"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Mirrors PIP/DLA care rates.
+  history:
+    - "£73.90 / £110.40 from 2025-04-07"
+
+- id: esa_rates
+  name: ESA (main phase) rates
+  category: benefits
+  value: "New-style PA 25+ £95.55 · Income-related PA 25+ £97.75 · Support component £50.35 · WRAG £37.95"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Income-related uprated 6.2%; contributory 3.8% (DWP corrected figures Jan 2026).
+  history:
+    - "PA £92.05, support £48.50, WRAG £36.55 from 2025-04-07"
+
+- id: jsa_new_style
+  name: New Style JSA
+  category: benefits
+  value: "25+ £95.55 · 18–24 £75.65"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Contribution-based; up to 182 days.
+  history:
+    - "£92.05 / £72.90 from 2025-04-07"
+
+- id: pension_credit_minimum_guarantee
+  name: Pension Credit standard minimum guarantee
+  category: benefits
+  value: "Single £238.00 · Couple £363.25"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Uprated 4.8% with the triple-lock earnings figure.
+  history:
+    - "£227.10 / £346.60 from 2025-04-07"
+
+- id: winter_fuel_payment
+  name: Winter Fuel Payment (winter 2026/27)
+  category: benefits
+  value: "£200 per eligible household (£300 if born before 28 Sep 1946)"
+  unit: one-off
+  valid_from: "2026-09-21"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/winter-fuel-payment
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Qualifying week 21–27 Sep 2026; clawed back in full via tax if individual income exceeds £35,000.
+  history:
+    - "Same structure winter 2025/26"
+    - "Restricted to Pension Credit recipients winter 2024/25"
+
+- id: ofgem_price_cap_current
+  name: Ofgem energy price cap (Jul–Sep 2026)
+  category: energy
+  value: "£1,862/year typical dual-fuel bill · Elec 26.11p/kWh, SC 57.19p/day · Gas 7.33p/kWh, SC 29.04p/day"
+  unit: typical annual bill (GB average, direct debit)
+  valid_from: "2026-07-01"
+  valid_to: "2026-09-30"
+  source_url: https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-unit-rates-and-standing-charges
+  source_org: Ofgem
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Up 13% vs Apr–Jun 2026. Varies by region and payment method. Next cap announced by 27 Aug 2026.
+  history:
+    - "£1,641 from 2026-04-01"
+    - "£1,758 from 2026-01-01"
+    - "£1,755 from 2025-10-01"
+
+- id: warm_home_discount
+  name: Warm Home Discount
+  category: energy
+  value: "£150"
+  unit: one-off electricity bill rebate
+  valid_from: "2026-10-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/the-warm-home-discount-scheme
+  source_org: gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Winter 2026/27 scheme; automatic for most eligible households.
+  history:
+    - "£150 winter 2025/26 (eligibility expanded)"
+    - "£150 winter 2024/25"
+
+- id: student_loan_plan1
+  name: Student loan Plan 1 threshold
+  category: student_loans
+  value: "£26,900 · 9% of income above"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/repaying-your-student-loan/what-you-pay
+  source_org: gov.uk / SLC
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Rises to £28,005 from 6 April 2027 (already announced).
+  history:
+    - "£26,065 from 2025-04-06"
+    - "£24,990 from 2024-04-06"
+
+- id: student_loan_plan2
+  name: Student loan Plan 2 threshold
+  category: student_loans
+  value: "£29,385 · 9% of income above"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/repaying-your-student-loan/what-you-pay
+  source_org: gov.uk / SLC
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: ""
+  history:
+    - "£28,470 from 2025-04-06"
+    - "£27,295 from 2024-04-06"
+
+- id: student_loan_plan4
+  name: Student loan Plan 4 (Scotland) threshold
+  category: student_loans
+  value: "£33,795 · 9% of income above"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/repaying-your-student-loan/what-you-pay
+  source_org: gov.uk / SLC
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: ""
+  history:
+    - "£32,745 from 2025-04-06"
+
+- id: student_loan_plan5
+  name: Student loan Plan 5 threshold
+  category: student_loans
+  value: "£25,000 · 9% of income above"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/repaying-your-student-loan/what-you-pay
+  source_org: gov.uk / SLC
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: First Plan 5 repayments became due April 2026.
+  history:
+    - "£25,000 (set for April 2026, unchanged)"
+
+- id: student_loan_postgrad
+  name: Postgraduate loan threshold
+  category: student_loans
+  value: "£21,000 · 6% of income above"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/repaying-your-student-loan/what-you-pay
+  source_org: gov.uk / SLC
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Frozen at £21,000 since introduction.
+  history:
+    - "£21,000 in 2025/26 and 2024/25"
+
+- id: student_loan_interest_rates
+  name: Student loan interest rates
+  category: student_loans
+  value: "Plans 1/4/5: 3.2% · Plan 2: 3.2–6.2% by income · Postgraduate: 6.2%"
+  unit: rates (academic year)
+  valid_from: "2025-09-01"
+  valid_to: "2026-08-31"
+  source_url: https://www.gov.uk/government/news/student-loans-interest-rates-and-repayment-threshold-announcement--6
+  source_org: gov.uk / DfE
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: From 1 Sep 2026 rates move to RPI 4.1% basis — Plans 1/4/5 4.1%, Plan 2 up to 7.1%, PG 7.1%.
+  history:
+    - "Plans 1/4/5 4.3%, Plan 2 max 7.3%, PG 7.3% from 2024-09-01"
+
+- id: tv_licence_fee
+  name: TV licence fee
+  category: other
+  value: "£180.00 (colour) · £60.50 (black & white)"
+  unit: per year
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.tvlicensing.co.uk/check-if-you-need-one/topics/tv-licence-types-and-costs-top2
+  source_org: TV Licensing (BBC)
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Uprated annually by CPI each 1 April.
+  history:
+    - "£174.50 from 2025-04-01"
+    - "£169.50 from 2024-04-01"
+
+- id: ved_standard_rate
+  name: Vehicle tax (VED) standard rate
+  category: other
+  value: "£200/year standard · £440/year expensive-car supplement"
+  unit: per year
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/vehicle-tax-rate-tables
+  source_org: DVLA / gov.uk
+  confidence: verified
+  checked_at: "2026-08-11"
+  notes: Cars registered after 1 Apr 2017, second payment onwards. Supplement threshold £40,000 list price (£50,000 for EVs from Apr 2026).
+  history:
+    - "£195 / £425 from 2025-04-01"
+    - "£190 / £410 from 2024-04-01"
