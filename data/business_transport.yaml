@@ -1,0 +1,388 @@
+# LODESTONE expansion wave 2 — business, employer, transport, high-churn figures (2026/27)
+# Collected 2026-08-12 from official sources.
+
+- id: mtd_income_tax_thresholds
+  name: Making Tax Digital for Income Tax phase-in
+  category: business
+  value: "Mandatory from 6 Apr 2026 for sole traders/landlords with qualifying income over £50,000 · over £30,000 from Apr 2027 · over £20,000 from Apr 2028"
+  unit: qualifying income thresholds
+  valid_from: "2026-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Live now — first cohort filing quarterly since April 2026. HMRC notifies those crossing the threshold from their Self Assessment return.
+  history:
+    - "Announced phase-in confirmed through 2028"
+
+- id: hmrc_late_payment_interest
+  name: HMRC late payment and repayment interest rates
+  category: tax
+  value: "Late payment 7.75% · repayment 2.75%"
+  unit: per year
+  valid_from: "2026-01-09"
+  valid_to: null
+  source_url: https://www.gov.uk/government/publications/rates-and-allowances-hmrc-interest-rates-for-late-and-early-payments/rates-and-allowances-hmrc-interest-rates
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Late payment = Bank base rate + 4%; repayment = base − 1% (floor 0.5%). Changes automatically ~13 working days after any base-rate move.
+  history:
+    - "8.00% / 3.00% from 2025-08-27"
+    - "8.25% / 3.25% from 2025-05-28"
+
+- id: hmrc_official_rate_of_interest
+  name: HMRC official rate of interest (beneficial loans)
+  category: tax
+  value: "3.75%"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/government/publications/rates-and-allowances-beneficial-loan-arrangements-hmrc-official-rates/beneficial-loan-arrangements-hmrc-official-rates
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Can now change in-year (no longer fixed for a whole tax year).
+  history:
+    - "3.75% from 2025-04-06"
+    - "2.25% from 2023-04-06"
+
+- id: annual_investment_allowance
+  name: Annual Investment Allowance
+  category: business
+  value: "£1,000,000"
+  unit: per year
+  valid_from: "2019-01-01"
+  valid_to: null
+  source_url: https://www.gov.uk/capital-allowances/annual-investment-allowance
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Made permanent at £1m (Autumn Statement 2022). Plant and machinery, not cars.
+  history:
+    - "£200,000 from 2016-01-01"
+    - "£500,000 from 2014-04-06"
+
+- id: cis_deduction_rates
+  name: CIS deduction rates (construction)
+  category: business
+  value: "20% registered · 30% unregistered · 0% gross payment status"
+  unit: of labour payment
+  valid_from: "2007-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/how-contractors-make-deductions
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Labour element only — not materials or VAT.
+  history:
+    - "Unchanged since 2007"
+
+- id: company_car_benefit_bik
+  name: Company car benefit-in-kind percentages
+  category: tax
+  value: "EV 4% · plug-in hybrids 4–16% by electric range · maximum 37% (170g/km+)"
+  unit: of list price
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/company-car-benefit-the-appropriate-percentage-480-appendix-2
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: EV rate rises 1 point per year (5% in 2027/28). 4% diesel supplement for non-RDE2 diesels, capped at 37%.
+  history:
+    - "EV 3% from 2025-04-06"
+    - "EV 2% from 2022-04-06"
+
+- id: van_benefit_charge
+  name: Van benefit and van fuel benefit charges
+  category: tax
+  value: "Van benefit £4,170 · van fuel £798"
+  unit: per year
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/increase-to-van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans/van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans-for-tax-year-2026-to-2027
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Zero-emission vans have a nil charge. CPI-uprated each April.
+  history:
+    - "£4,020 / £769 from 2025-04-06"
+
+- id: car_fuel_benefit_multiplier
+  name: Car fuel benefit charge multiplier
+  category: tax
+  value: "£29,200"
+  unit: multiplier
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/government/publications/increase-to-van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans/van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans-for-tax-year-2026-to-2027
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Multiplied by the car's benefit-in-kind percentage.
+  history:
+    - "£28,200 from 2025-04-06"
+
+- id: fuel_duty_rates
+  name: Fuel duty (petrol and diesel)
+  category: tax
+  value: "52.95p per litre"
+  unit: pence per litre
+  valid_from: "2022-03-23"
+  valid_to: "2026-08-31"
+  source_url: https://www.gov.uk/government/publications/rates-and-allowances-excise-duty-hydrocarbon-oils/excise-duty-hydrocarbon-oils-rates
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: The 5p cut is still in force but ends via a staggered reversal September–December 2026, with inflation uprating resuming April 2027 — this figure will change soon.
+  history:
+    - "57.95p from 2011-03-23 (pre-cut)"
+
+- id: insurance_premium_tax
+  name: Insurance Premium Tax
+  category: tax
+  value: "Standard 12% · higher 20%"
+  unit: of premium
+  valid_from: "2017-06-01"
+  valid_to: null
+  source_url: https://www.gov.uk/tax-on-shopping/insurance-premium-tax
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Higher rate covers travel insurance and supplier-sold vehicle/appliance insurance.
+  history:
+    - "10% from 2016-10-01"
+    - "9.5% from 2015-11-01"
+
+- id: air_passenger_duty
+  name: Air Passenger Duty
+  category: transport
+  value: "Domestic £8/£16 · Band A £15/£32 · Band B £102/£244 · Band C £106/£253 (reduced/standard)"
+  unit: per passenger
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/guidance/rates-and-allowances-for-air-passenger-duty
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: 2027/28 rates already published (rise from 1 Apr 2027). Reduced rate = lowest class with seat pitch under 40 inches.
+  history:
+    - "Domestic reduced £7 from 2025-04-01"
+
+- id: royal_mail_stamp_prices
+  name: Royal Mail stamp prices (standard letter)
+  category: other
+  value: "1st class £1.80 · 2nd class 91p"
+  unit: per letter up to 100g
+  valid_from: "2026-04-07"
+  valid_to: null
+  source_url: https://www.royalmail.com/current-postage-prices
+  source_org: Royal Mail
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Royal Mail now reviews prices more than once a year — another change possible within months.
+  history:
+    - "1st £1.70 / 2nd 87p from 2025-04-07"
+    - "1st £1.65 / 2nd 85p from 2024-10-07"
+
+- id: bus_fare_cap_england
+  name: England bus fare cap
+  category: transport
+  value: "£3 single fare cap"
+  unit: per single journey
+  valid_from: "2025-01-01"
+  valid_to: "2026-12-31"
+  source_url: https://www.gov.uk/guidance/3-national-bus-fare-cap
+  source_org: DfT
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Participating routes in England outside London. Announced to REDUCE to £2 from 1 January 2027.
+  history:
+    - "£2 from 2023-01-01"
+
+- id: rail_fares_increase
+  name: Regulated rail fares change 2026 (England)
+  category: transport
+  value: "0% — fares frozen (first freeze in 30 years)"
+  unit: annual change
+  valid_from: "2026-03-01"
+  valid_to: "2027-02-28"
+  source_url: https://www.gov.uk/government/news/passengers-save-millions-as-rail-fare-freeze-starts
+  source_org: DfT
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Covers regulated fares (seasons, peak returns) until March 2027; avoided a 5.8% rise.
+  history:
+    - "+4.6% from 2025-03-02"
+    - "+4.9% from 2024-03-03"
+
+- id: driving_licence_fees
+  name: Driving licence fees
+  category: transport
+  value: "First licence £34 online (£43 post) · 10-year renewal £14 online"
+  unit: per licence
+  valid_from: "2014-10-31"
+  valid_to: null
+  source_url: https://www.gov.uk/driving-licence-fees
+  source_org: DVLA
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Unchanged since 2014. Renewal at 70+ is free.
+  history:
+    - "First licence £50 before 2014-10-31"
+
+- id: student_maintenance_loan_max
+  name: Maximum maintenance loan (England)
+  category: other
+  value: "£10,830 (away from home, outside London) · £14,135 London · £9,118 at home"
+  unit: per year 2026/27
+  valid_from: "2026-08-01"
+  valid_to: "2027-07-31"
+  source_url: https://www.gov.uk/student-finance/new-fulltime-students
+  source_org: Student Finance England
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Means-tested on household income.
+  history:
+    - "£10,544 from 2025-08-01"
+    - "£10,227 from 2024-08-01"
+
+- id: apprenticeship_levy
+  name: Apprenticeship Levy
+  category: business
+  value: "0.5% of pay bill · £15,000 annual allowance"
+  unit: rate / allowance
+  valid_from: "2017-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Effectively payable only by employers with a pay bill over £3m.
+  history:
+    - "Unchanged since 2017-04-06"
+
+- id: statutory_family_pay_rates
+  name: Statutory Adoption / Shared Parental / Parental Bereavement Pay
+  category: benefits
+  value: "£194.32 per week (or 90% of earnings if lower)"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Same standard family rate as SMP/SPP; also covers neonatal care pay. First 6 weeks of adoption/maternity pay remain 90% of earnings uncapped.
+  history:
+    - "£187.18 from 2025-04-06"
+
+- id: employment_tribunal_limits
+  name: Employment tribunal limits
+  category: business
+  value: "Unfair dismissal compensatory award cap £123,543 · week's pay cap £751"
+  unit: caps from April 2026
+  valid_from: "2026-04-06"
+  valid_to: null
+  source_url: https://www.legislation.gov.uk/uksi/2026/310/schedule/made
+  source_org: SI 2026/310
+  confidence: secondary
+  checked_at: "2026-08-12"
+  notes: Corroborated across legal sources; the compensatory cap is reported to be abolished entirely from 1 January 2027 — a major change to watch.
+  history:
+    - "£118,223 / £719 from 2025-04-06"
+
+- id: pension_auto_enrolment_min_contributions
+  name: Auto-enrolment minimum pension contributions
+  category: pensions
+  value: "8% total (employer minimum 3%) on qualifying earnings £6,240–£50,270"
+  unit: of qualifying earnings
+  valid_from: "2019-04-06"
+  valid_to: null
+  source_url: https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay
+  source_org: DWP / gov.uk
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Unchanged since April 2019.
+  history:
+    - "5% total from 2018-04-06"
+    - "2% total from 2012 staging"
+
+- id: water_bill_average_england
+  name: Average household water and sewerage bill (England & Wales)
+  category: other
+  value: "£639 per year"
+  unit: 2026/27 average
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.water.org.uk/annual-average-bill-changes-2026-27
+  source_org: Water UK
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Up £33 (5.4%) on 2025/26; varies by company; annual rises set to 2030 under Ofwat determinations.
+  history:
+    - "£606 from 2025-04-01"
+
+- id: vehicle_first_registration_fee
+  name: Vehicle first registration fee
+  category: transport
+  value: "£55"
+  unit: one-off
+  valid_from: "2008-04-01"
+  valid_to: null
+  source_url: https://www.gov.uk/vehicle-registration/new-registrations-fee
+  source_org: DVLA
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Unchanged since 2008.
+  history:
+    - "Unchanged since 2008-04-01"
+
+- id: national_insurance_lel
+  name: NI Lower Earnings Limit
+  category: ni
+  value: "£129 per week (£6,708 per year)"
+  unit: per week
+  valid_from: "2026-04-06"
+  valid_to: "2027-04-05"
+  source_url: https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: The threshold for qualifying NI credit years and SSP/SMP eligibility.
+  history:
+    - "£125/week from 2025-04-06"
+    - "£123/week from 2023-04-06"
+
+- id: plastic_packaging_tax
+  name: Plastic Packaging Tax
+  category: business
+  value: "£228.82 per tonne"
+  unit: per tonne
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/guidance/check-if-you-need-to-register-for-plastic-packaging-tax
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Packaging with under 30% recycled plastic. CPI-uprated each 1 April.
+  history:
+    - "£223.69 from 2025-04-01"
+    - "£217.85 from 2024-04-01"
+
+- id: ated_bands
+  name: Annual Tax on Enveloped Dwellings
+  category: tax
+  value: "Company-held dwellings over £500k · bands £4,600 to £303,450 per year"
+  unit: per year 2026/27
+  valid_from: "2026-04-01"
+  valid_to: "2027-03-31"
+  source_url: https://www.gov.uk/guidance/annual-tax-on-enveloped-dwellings-the-basics
+  source_org: HMRC
+  confidence: verified
+  checked_at: "2026-08-12"
+  notes: Six bands (£4,600 / £9,450 / £32,200 / £75,450 / £151,450 / £303,450). Return due by 30 April in-period.
+  history:
+    - "Lowest band £4,450 from 2025-04-01"
