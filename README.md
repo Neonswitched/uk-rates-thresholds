@@ -1,12 +1,12 @@
 # UK Rates & Thresholds — open dataset
 
-**108 current UK official figures** — Income Tax, National Insurance, benefits, wages, pensions, savings, energy and government fees — each **effective-dated** and linked to its **official source**. Built and kept fresh for **[rates.trycashpilot.com](https://rates.trycashpilot.com)**.
+**133 current UK official figures** — Income Tax, National Insurance, benefits, wages, pensions, savings, energy and government fees — each **effective-dated** and linked to its **official source**. Built and kept fresh for **[rates.trycashpilot.com](https://rates.trycashpilot.com)**.
 
 > Data, not advice. Verify with the linked official source before acting.
 
 ## What's here
 
-- **`data/*.yaml`** — the 108 figures. Every entry is self-describing:
+- **`data/*.yaml`** — the 133 figures. Every entry is self-describing:
   ```yaml
   - id: income_tax_personal_allowance
     name: Income Tax Personal Allowance
