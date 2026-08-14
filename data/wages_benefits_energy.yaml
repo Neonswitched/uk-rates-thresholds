@@ -367,7 +367,7 @@
   source_url: https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-unit-rates-and-standing-charges
   source_org: Ofgem
   confidence: verified
-  checked_at: "2026-08-11"
+  checked_at: "2026-08-14"
   notes: Up 13% vs Apr–Jun 2026. Varies by region and payment method. Next cap announced by 27 Aug 2026.
   history:
     - "£1,641 from 2026-04-01"
